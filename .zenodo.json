@@ -1,0 +1,28 @@
+{
+  "title": "Nil versus Nilpotent Evolution Algebras of Arbitrary Dimension (Lean 4)",
+  "description": "<p>This work resolves both parts of Question 15 (Nil versus nilpotent, Section 3.1) of I. Kaygorodov, C. Martín González, and A. Viruel, <em>Evolution algebras: a survey of results and a list of open problems</em>, <code>arXiv:2610.22248</code> (October 2026; <code>FORM-20857</code>). Question 15 asks for a combinatorial characterization of nil evolution algebras of arbitrary dimension via their directed graph Γ(A, B), and whether a finitely generated evolution algebra that is nil of bounded principal index must be nilpotent.</p><p>Over any field (more generally any integral domain) K and in arbitrary finite or infinite dimension, we prove first that A is principal-nil iff Γ(A, B) has no oriented cycles (<code>nil_iff_acyclic</code>, <code>nil_iff_acyclic_field</code>), with quantitative bound x^(s+2) = 0 on s-supported elements and an explicit non-nil cycle-sum witness. Second, we answer the bounded-index question affirmatively—without even requiring finite generation—proving for every m ≥ 1 that bounded principal nil index ≤ m, absence of directed walks of length m − 1 in Γ(A, B), and right nilpotency of index ≤ m are equivalent (<code>nilOfIndex_tfae</code>, <code>nilOfBoundedIndex_iff_nilpotent</code>), implying full nilpotency with sharp bound A^(2^(m−2)+1) = 0 for m ≥ 2. Companion theorems prove necessity of bounded index via the 1-generated infinite ray algebra and sharpness via n-dimensional chain algebras.</p><p>All 13 theorems are verified in <code>NilVersusNilpotent.lean</code> (1,563 lines), a standalone zero-import <code>Init</code>-only Lean 4 (v4.36.0) file using only <code>[propext, Classical.choice, Quot.sound]</code>, paired with <code>verify_all.py</code>. GitHub: https://github.com/sntntHb/nil-versus-nilpotent-evolution-algebras-q15-lean4.</p>",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "evolution algebras",
+    "nil algebras",
+    "nilpotent algebras",
+    "directed graphs",
+    "principal powers",
+    "non-associative algebras"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:2610.22248",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}

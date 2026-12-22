@@ -1,6 +1,6 @@
 # Nil versus Nilpotent Evolution Algebras (`arXiv:2610.22248`, Question 15, Lean 4)
 
-[![Lean 4](https://img.shields.io/badge/Lean-v4.36.0-blue.svg)](https://lean-lang.org/)
+[![Lean 4](https://img.shields.io/badge/Lean-v4.36.0-blue.svg)](https://lean-lang.org/) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25542997.svg)](https://doi.org/10.5281/zenodo.25542997)
 [![Dependencies](https://img.shields.io/badge/Dependencies-Init--only-brightgreen.svg)](NilVersusNilpotent.lean)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Unsolved Science PR #4994](https://img.shields.io/badge/Unsolved%20Science-PR%20%234994-purple.svg)](https://github.com/Okidoki9903/unsolved-science/pull/4994)
@@ -48,3 +48,9 @@ Let $K$ be any field (more generally, any integral domain), and let $A$ be an ev
 lean NilVersusNilpotent.lean
 python3 verify_all.py
 ```
+
+## Citation
+
+- **Version DOI (`v1.0.0`):** [10.5281/zenodo.25542997](https://doi.org/10.5281/zenodo.25542997)
+- **Concept DOI (all versions):** [10.5281/zenodo.25542996](https://doi.org/10.5281/zenodo.25542996)
+- **Zenodo Record:** https://zenodo.org/record/25542997

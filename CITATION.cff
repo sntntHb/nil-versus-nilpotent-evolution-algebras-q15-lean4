@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software or formalization, please cite it as below."
+title: "Nil versus Nilpotent Evolution Algebras of Arbitrary Dimension (Lean 4)"
+authors:
+  - family-names: Takeyama
+    given-names: Keito
+repository-code: "https://github.com/sntntHb/nil-versus-nilpotent-evolution-algebras-q15-lean4"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-23"
+doi: "10.5281/zenodo.25542997"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25542997"
+    description: "Zenodo archive for v1.0.0"
+  - type: doi
+    value: "10.5281/zenodo.25542996"
+    description: "Zenodo concept DOI (all versions)"
